@@ -1,0 +1,20 @@
+@font-face{font-family:Figtree;src:url(Figtree.ttf);font-weight:300 900;font-display:swap}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{font:400 1.0625rem/1.65 Figtree,system-ui,sans-serif;color:#faeed8;background:#0e2b30}
+a{color:#f7b99a;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid #f0a987;outline-offset:4px;border-radius:4px}
+.hero{min-height:88svh;display:grid;align-content:end;padding:2rem max(1.5rem,calc(50vw - 34rem)) 4rem;background:linear-gradient(180deg,rgba(14,43,48,.1) 20%,rgba(14,43,48,.82) 72%,#0e2b30),url(mar.jpg) 50% 45%/cover}
+.hero img{width:72px;height:72px;border-radius:50%;margin-bottom:1.5rem}
+h1{font-size:clamp(2.75rem,9vw,5rem);line-height:1.02;font-weight:650;letter-spacing:-.025em}
+.hero p{font-size:1.25rem;line-height:1.5;max-width:34ch;margin-top:1rem}
+main{padding:3.5rem max(1.5rem,calc(50vw - 34rem)) 4rem}
+h2{font-size:1.5rem;line-height:1.25;font-weight:650;margin:3rem 0 .75rem;text-wrap:balance}
+main>h2:first-child,main>h1+p{margin-top:0}
+p,li{max-width:66ch}p+p{margin-top:.9rem}ul{padding-left:1.2rem;margin:.9rem 0}li+li{margin-top:.4rem}
+.canais{list-style:none;padding:0;margin:0;border-top:1px solid #3a5a5e}
+.canais li{max-width:none;margin:0;border-bottom:1px solid #3a5a5e}
+.canais a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.1rem 1.5rem;padding:1.1rem 0;color:inherit;text-decoration:none}
+.canais b{font-size:1.25rem;font-weight:600}.canais span{color:#c9d3c8}.canais a:hover b{color:#f7b99a}
+.texto h1{font-size:clamp(2.1rem,6vw,3rem);margin:1.5rem 0 .75rem}
+footer{padding:1.75rem max(1.5rem,calc(50vw - 34rem)) 3rem;border-top:1px solid #3a5a5e;color:#c9d3c8;display:flex;flex-wrap:wrap;gap:.5rem 1.5rem}
